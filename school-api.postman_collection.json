@@ -1,0 +1,659 @@
+{
+  "info": {
+    "_postman_id": "d1638a8b-18b4-4c5f-ae4d-6609eb53e7f0",
+    "name": "school-api",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "51437377",
+    "_collection_link": "https://go.postman.co/collection/51437377-d1638a8b-18b4-4c5f-ae4d-6609eb53e7f0?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Register",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{api_url}}/api/register?name=Amisha Gupta&email={{email}}&password={{password}}",
+          "host": [
+            "{{api_url}}"
+          ],
+          "path": [
+            "api",
+            "register"
+          ],
+          "query": [
+            {
+              "key": "name",
+              "value": "Amisha Gupta",
+              "type": "text"
+            },
+            {
+              "key": "email",
+              "value": "{{email}}",
+              "type": "text"
+            },
+            {
+              "key": "password",
+              "value": "{{password}}",
+              "type": "text"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Login",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "email",
+              "value": "{{email}}",
+              "type": "text",
+              "uuid": "8d852d11-6521-4554-995f-a8ada2ba4643"
+            },
+            {
+              "key": "password",
+              "value": "{{password}}",
+              "type": "text",
+              "uuid": "20c2ba5f-913b-4b60-88e8-cb1e2333d51e"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{api_url}}/api/login",
+          "host": [
+            "{{api_url}}"
+          ],
+          "path": [
+            "api",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getIncome",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{api_url}}/api/income",
+          "host": [
+            "{{api_url}}"
+          ],
+          "path": [
+            "api",
+            "income"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "createIncome",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "student_name",
+              "value": "Arpita",
+              "type": "text",
+              "uuid": "d2cb614c-b151-4f03-bde9-dce6fd17c0c1"
+            },
+            {
+              "key": "fee_type",
+              "value": "tuition fee",
+              "type": "text",
+              "uuid": "b01474e2-8f2f-4035-8c14-b0e470919060"
+            },
+            {
+              "key": "amount",
+              "value": "2000",
+              "type": "text",
+              "uuid": "3122fde9-06a8-4213-90fc-00bdb0670ce0"
+            },
+            {
+              "key": "payment_date",
+              "value": "2026-05-28",
+              "type": "text",
+              "uuid": "9f30abe8-944c-4cd3-a494-c488a870c1aa"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{api_url}}/api/income",
+          "host": [
+            "{{api_url}}"
+          ],
+          "path": [
+            "api",
+            "income"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "UpdateIncome",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "student_name",
+              "value": "Arpita Gupta",
+              "type": "text",
+              "uuid": "d2cb614c-b151-4f03-bde9-dce6fd17c0c1"
+            },
+            {
+              "key": "fee_type",
+              "value": "tuition fee",
+              "type": "text",
+              "uuid": "b01474e2-8f2f-4035-8c14-b0e470919060"
+            },
+            {
+              "key": "amount",
+              "value": "2000",
+              "type": "text",
+              "uuid": "3122fde9-06a8-4213-90fc-00bdb0670ce0"
+            },
+            {
+              "key": "payment_date",
+              "value": "2026-05-28",
+              "type": "text",
+              "uuid": "9f30abe8-944c-4cd3-a494-c488a870c1aa"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{api_url}}/api/income/5?_method=PUT",
+          "host": [
+            "{{api_url}}"
+          ],
+          "path": [
+            "api",
+            "income",
+            "5"
+          ],
+          "query": [
+            {
+              "key": "_method",
+              "value": "PUT"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "DeleteIncome",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{api_url}}/api/income/4",
+          "host": [
+            "{{api_url}}"
+          ],
+          "path": [
+            "api",
+            "income",
+            "4"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Logout",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{api_url}}/api/logout",
+          "host": [
+            "{{api_url}}"
+          ],
+          "path": [
+            "api",
+            "logout"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getExpense",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{api_url}}/api/expense",
+          "host": [
+            "{{api_url}}"
+          ],
+          "path": [
+            "api",
+            "expense"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "createExpense",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": []
+        },
+        "url": {
+          "raw": "{{api_url}}/api/expense?expense_title=grocery&category=basic utilities&amount=3467&expense_date=2026-04-23",
+          "host": [
+            "{{api_url}}"
+          ],
+          "path": [
+            "api",
+            "expense"
+          ],
+          "query": [
+            {
+              "key": "expense_title",
+              "value": "grocery",
+              "type": "text"
+            },
+            {
+              "key": "category",
+              "value": "basic utilities",
+              "type": "text"
+            },
+            {
+              "key": "amount",
+              "value": "3467",
+              "type": "text"
+            },
+            {
+              "key": "expense_date",
+              "value": "2026-04-23",
+              "type": "text"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "updateExpense",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "expense_title",
+              "value": "Grocery",
+              "type": "text",
+              "uuid": "c219d3c7-6c76-4b4e-8531-0a93fd433d5a"
+            },
+            {
+              "key": "category",
+              "value": "Basic-Utilities",
+              "type": "text",
+              "uuid": "0a6cb751-3331-486a-b868-169c189ddf0a"
+            },
+            {
+              "key": "amount",
+              "value": "6476",
+              "type": "text",
+              "uuid": "7650a07c-76a8-4bdb-90ee-0c7b43ccfa9b"
+            },
+            {
+              "key": "expense_date",
+              "value": "2026-04-24",
+              "type": "text",
+              "uuid": "8fcf8f44-e0e4-4173-8554-a4dd95f06f86"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{api_url}}/api/expense/3?_method=PUT&&&",
+          "host": [
+            "{{api_url}}"
+          ],
+          "path": [
+            "api",
+            "expense",
+            "3"
+          ],
+          "query": [
+            {
+              "key": "_method",
+              "value": "PUT"
+            },
+            {
+              "key": null,
+              "value": null
+            },
+            {
+              "key": null,
+              "value": null
+            },
+            {
+              "key": "",
+              "value": null
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "deleteExpense",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{api_url}}/api/expense/4",
+          "host": [
+            "{{api_url}}"
+          ],
+          "path": [
+            "api",
+            "expense",
+            "4"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getPayroll",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{api_url}}/api/payroll",
+          "host": [
+            "{{api_url}}"
+          ],
+          "path": [
+            "api",
+            "payroll"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "createPayroll",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "employee_name",
+              "value": "Priya",
+              "type": "text",
+              "uuid": "3c06c937-01ed-43d3-b6f7-ea70870bef26"
+            },
+            {
+              "key": "salary",
+              "value": "77655",
+              "type": "text",
+              "uuid": "9d0af7bd-be88-4a81-98b1-4cafaedecded"
+            },
+            {
+              "key": "bonus",
+              "value": "6545",
+              "type": "text",
+              "uuid": "311d16b6-04b7-4ef1-ba22-8fe92dc88091"
+            },
+            {
+              "key": "deduction",
+              "value": "3234",
+              "type": "text",
+              "uuid": "a1575aec-bf07-489e-b37d-42138453bdea"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{api_url}}/api/payroll",
+          "host": [
+            "{{api_url}}"
+          ],
+          "path": [
+            "api",
+            "payroll"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "updatePayroll",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "employee_name",
+              "value": "Amuu",
+              "type": "text",
+              "uuid": "61d4dbaf-77dc-4f18-8c64-1a043369a19b"
+            },
+            {
+              "key": "salary",
+              "value": "65676",
+              "type": "text",
+              "uuid": "fb888884-0659-466c-841f-b0e3990ca5c4"
+            },
+            {
+              "key": "bonus",
+              "value": "6545",
+              "type": "text",
+              "uuid": "284c204b-fe7c-4e44-9e95-874f9b1e6080"
+            },
+            {
+              "key": "deduction",
+              "value": "4343",
+              "type": "text",
+              "uuid": "476f677e-8b05-473d-9c97-df9472424423"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{api_url}}/api/payroll/4?_method=PUT",
+          "host": [
+            "{{api_url}}"
+          ],
+          "path": [
+            "api",
+            "payroll",
+            "4"
+          ],
+          "query": [
+            {
+              "key": "_method",
+              "value": "PUT",
+              "type": "text"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "deletePayroll",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{api_url}}/api/payroll/4",
+          "host": [
+            "{{api_url}}"
+          ],
+          "path": [
+            "api",
+            "payroll",
+            "4"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
